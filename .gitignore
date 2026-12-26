@@ -1,0 +1,31 @@
+# Secrets and local-only files: never commit or share
+ApacaKeys/
+.env
+*.env
+
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Local data, logs and registry (large; rebuilt from the recorded snapshots)
+data/derived/
+logs/
+
+sealed/
+
+# Large / third-party: not in git
+*.pdf
+.venv/
+data/raw/bars/
+data/raw/recorder/
+data/raw/*.parquet
+sealed/
+
+# build artifacts
+*.egg-info/
+
+# Per-run history exports are rebuilt from logs/ (scripts/export_run.py --all); only the comparison index is tracked
+run_history/*/

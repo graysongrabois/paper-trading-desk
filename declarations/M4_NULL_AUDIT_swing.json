@@ -1,0 +1,30 @@
+{
+ "track": "swing",
+ "n_worlds": 50,
+ "n_symbols": 100,
+ "window": [
+  "2016-04-01",
+  "2024-10-31"
+ ],
+ "K": 5,
+ "rules": [
+  "sw_label_t2",
+  "sw_label_t5",
+  "sw_label_t10",
+  "sw_label_t5_vol15"
+ ],
+ "rate_dsr_K_ge_0.95": 0.38,
+ "rate_pbo_le_0.10": 0.96,
+ "rate_beats_buy_and_hold": 0.0,
+ "rate_alpha_ci_above_zero": 0.0,
+ "rate_psr_unadjusted_ge_0.95": 0.5,
+ "rate_full_statistical_gate": 0.0,
+ "by_kind": {
+  "random_walk": 0.0,
+  "block_permuted": 0.0
+ },
+ "mean_best_net_bp_per_trade": -18.048962332916016,
+ "nominal_level": 0.05,
+ "verdict": "PASS",
+ "note": "Block-permuted worlds keep the real 2016-2024 drift, so a long-only rule inherits it as beta; the buy-and-hold and alpha items reject that."
+}

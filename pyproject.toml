@@ -1,0 +1,12 @@
+[project]
+name = "aise"
+version = "0.1.0"
+description = "AI-Stock-Ecosystem: simulation-based research instrument (paper only)"
+requires-python = ">=3.12"
+dependencies = ["numpy", "pandas", "pyarrow", "duckdb", "scipy", "requests", "streamlit", "plotly", "scikit-learn", "joblib"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+markers = ["network: needs the Alpaca API", "slow: long-running"]

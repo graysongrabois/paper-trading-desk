@@ -1,0 +1,96 @@
+{
+ "run_id": "exp11_A_swing_20261108T181634Z",
+ "track": "swing",
+ "K_swing": 5,
+ "K_budget": 30,
+ "best": "sw_label_t10",
+ "pbo": {
+  "pbo": 0.0025,
+  "n_combos": 2000,
+  "S": 16,
+  "N": 4,
+  "T": 2162,
+  "degradation_slope": -0.9491376691669647,
+  "prob_oos_loss": 0.1545,
+  "mean_is_sr_best": 0.016036094697302012,
+  "mean_oos_sr_best": 0.015748462033891474,
+  "note": "CSCV is not chronological; diagnostic of the selection procedure, coarse for small N (R4.4)"
+ },
+ "effective_k": {
+  "N": 4,
+  "clusters": 2,
+  "silhouette": 0.7712344832742227,
+  "marchenko_pastur": 1,
+  "effective_rank": 1.4936938863822733,
+  "k_lower": 1,
+  "k_upper": 2,
+  "note": "estimators validated only on simulated clusters (LdP26 A.3); report DSR at both bounds"
+ },
+ "reality_check": {
+  "T": 2162,
+  "N": 4,
+  "B": 2000,
+  "seed": 0,
+  "best_col": 2,
+  "best_mean_daily": 5.2425492499908206e-05,
+  "reality_check_p": 0.2175,
+  "naive_p_best": 0.2065,
+  "per_column_adjusted_p": [
+   0.9445,
+   0.316,
+   0.2175,
+   0.89
+  ],
+  "other_blocks": [
+   {
+    "mean_block": 5,
+    "reality_check_p": 0.2305,
+    "naive_p_best": 0.217,
+    "per_column_adjusted_p": [
+     0.949,
+     0.3175,
+     0.2305,
+     0.8805
+    ]
+   },
+   {
+    "mean_block": 20,
+    "reality_check_p": 0.1995,
+    "naive_p_best": 0.1865,
+    "per_column_adjusted_p": [
+     0.9665,
+     0.297,
+     0.1995,
+     0.9125
+    ]
+   }
+  ],
+  "note": "B=2000, mean block 10 trading days; Sullivan used B=500, the block length is this project's inference"
+ },
+ "random_entries": {
+  "rule": "sw_label_t10",
+  "n_draws": 100,
+  "sharpe_p95": 0.04937744557612624,
+  "sharpe_mean": 0.04171936678871327,
+  "share_at_or_above_best": 1.0
+ },
+ "buy_and_hold": {
+  "sharpe_daily": 0.044300691965087055,
+  "mean_net_daily_bp": 5.114991381637451,
+  "per_year_net_daily_bp": {
+   "2016": 5.24743868324054,
+   "2017": 7.472742605930322,
+   "2018": -2.231393132535574,
+   "2019": 9.637848708141389,
+   "2020": 8.363402374504634,
+   "2021": 8.192462370336226,
+   "2022": -3.5703567457517495,
+   "2023": 6.935265322734072,
+   "2024": 6.132397539115083
+  }
+ },
+ "candidates": [],
+ "declaration_sha256": "eea1def5743e3812a92a18f983c6c15518f0d732f5c9b61efe17d0fc7b9ef07b",
+ "market_for_alpha": "Ken French daily Mkt-RF + RF",
+ "verdict": "NULL: no swing rule passes every gate item on the discovery sample"
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rehearsal days · Cockpit</title>
+<link rel="stylesheet" href="/ds.css">
+</head>
+<body>
+<div class="paperstrip" role="status">PAPER, nothing trades until Start</div>
+<div id="chrome"></div>
+<main class="page">
+  <section class="panel" data-panel="picker">
+    <h2>Rehearsal batch</h2>
+    <div class="body"><div class="row"><select id="batchsel"></select><span id="batchinfo" class="mute"></span></div></div>
+  </section>
+  <section class="panel" data-panel="stepper">
+    <h2>Day by day <span class="spacer"></span><span id="daylab" class="mute"></span></h2>
+    <div class="body row"><button id="prev" class="btn" type="button">◀ Previous day</button><div id="chips" class="chips"></div><button id="next" class="btn" type="button">Next day ▶</button></div>
+  </section>
+  <div class="cols">
+    <section class="panel" data-panel="daycurve">
+      <h2>Equity up to this day</h2>
+      <div class="body"><div id="equity" class="chart"></div></div>
+      <div id="eqlegend" class="legend"></div>
+    </section>
+    <section class="panel" data-panel="daytable">
+      <h2>This day</h2>
+      <div id="daytable" class="body flush"></div>
+    </section>
+  </div>
+  <section class="panel" data-panel="daysessions">
+    <h2>The analyst's sessions this day</h2>
+    <div id="daysessions" class="body flush"></div>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/lightweight-charts@5.2.1/dist/lightweight-charts.standalone.production.js" onerror="window.__lwFailed=true"></script>
+<script type="module" src="/js/rehearsal.js"></script>
+</body>
+</html>

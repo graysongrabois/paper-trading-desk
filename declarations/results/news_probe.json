@@ -1,0 +1,79 @@
+{
+ "probed_at": "2026-11-07T20:07:36.566585+00:00",
+ "endpoint": "https://data.alpaca.markets/v1beta1/news",
+ "plan_note": "paper keys as configured; plan not read from the API",
+ "access": {
+  "ok": true,
+  "status": 200,
+  "articles_returned": 5,
+  "keys_in_article": [
+   "author",
+   "content",
+   "created_at",
+   "headline",
+   "id",
+   "images",
+   "source",
+   "summary",
+   "symbols",
+   "updated_at",
+   "url"
+  ]
+ },
+ "coverage": [
+  {
+   "day": "2026-11-02",
+   "pre_market_0400_0930": 300,
+   "regular_0930_1600": 300,
+   "earliest_pre_market_et": "01:02:49"
+  },
+  {
+   "day": "2026-11-03",
+   "pre_market_0400_0930": 300,
+   "regular_0930_1600": 300,
+   "earliest_pre_market_et": "04:01:31"
+  },
+  {
+   "day": "2026-11-04",
+   "pre_market_0400_0930": 300,
+   "regular_0930_1600": 300,
+   "earliest_pre_market_et": "04:01:24"
+  },
+  {
+   "day": "2026-11-05",
+   "pre_market_0400_0930": 300,
+   "regular_0930_1600": 300,
+   "earliest_pre_market_et": "04:00:02"
+  },
+  {
+   "day": "2026-11-06",
+   "pre_market_0400_0930": 300,
+   "regular_0930_1600": 300,
+   "earliest_pre_market_et": "04:01:39"
+  }
+ ],
+ "created_at": {
+  "n_articles": 3000,
+  "updated_minus_created_s": {
+   "min": 0.0,
+   "median": 0.0,
+   "p90": 0.0,
+   "max": 273456.0
+  },
+  "share_updated_equals_created_pct": 98.7,
+  "granularity": {
+   "created_at has seconds": 2939,
+   "created_at on a whole minute": 61
+  },
+  "pre_market_pages_in_created_at_order": "0/5",
+  "sources": {
+   "benzinga": 1285,
+   "fiscal.ai": 1715
+  }
+ },
+ "summary": {
+  "access": "free plan: news endpoint answered 200 with our paper keys",
+  "pre_market": "1500 pre-market articles over 5 weekdays (vs 1500 in regular hours)",
+  "created_at": "see created_at block; publish-vs-ingest cannot be decided from the payload alone"
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "kind": "retrospective, report-only; changes no EXPERIMENT_01 verdict",
+ "note": "B=2000, mean block 10 trading days (5 and 20 also shown). Sullivan used B=500; the block length for intraday-flat daily returns is an inference of this project.",
+ "runs": {
+  "exp01_A_5min_20261105T143205Z": {
+   "T": 2162,
+   "N": 29,
+   "B": 2000,
+   "seed": 0,
+   "best_col": 28,
+   "best_mean_daily": -0.00016242745091474154,
+   "reality_check_p": 1.0,
+   "naive_p_best": 1.0,
+   "other_blocks": [
+    {
+     "mean_block": 5,
+     "reality_check_p": 1.0,
+     "naive_p_best": 1.0
+    },
+    {
+     "mean_block": 20,
+     "reality_check_p": 1.0,
+     "naive_p_best": 1.0
+    }
+   ],
+   "note": "B=2000, mean block 10 trading days; Sullivan used B=500, the block length is this project's inference",
+   "best_rule": "rev_20_2",
+   "dates": [
+    "2016-04-01",
+    "2024-10-31"
+   ]
+  },
+  "exp01_A_daily_20261103T220047Z": {
+   "T": 2162,
+   "N": 29,
+   "B": 2000,
+   "seed": 0,
+   "best_col": 16,
+   "best_mean_daily": 0.00041421935218739813,
+   "reality_check_p": 0.012,
+   "naive_p_best": 0.011,
+   "other_blocks": [
+    {
+     "mean_block": 5,
+     "reality_check_p": 0.022,
+     "naive_p_best": 0.021
+    },
+    {
+     "mean_block": 20,
+     "reality_check_p": 0.0055,
+     "naive_p_best": 0.005
+    }
+   ],
+   "note": "B=2000, mean block 10 trading days; Sullivan used B=500, the block length is this project's inference",
+   "best_rule": "mom_5_20",
+   "dates": [
+    "2016-04-01",
+    "2024-10-31"
+   ]
+  },
+  "exp01_B_5min_20261105T145144Z": {
+   "T": 2162,
+   "N": 29,
+   "B": 2000,
+   "seed": 0,
+   "best_col": 28,
+   "best_mean_daily": -9.138666220683822e-05,
+   "reality_check_p": 1.0,
+   "naive_p_best": 1.0,
+   "other_blocks": [
+    {
+     "mean_block": 5,
+     "reality_check_p": 1.0,
+     "naive_p_best": 1.0
+    },
+    {
+     "mean_block": 20,
+     "reality_check_p": 1.0,
+     "naive_p_best": 1.0
+    }
+   ],
+   "note": "B=2000, mean block 10 trading days; Sullivan used B=500, the block length is this project's inference",
+   "best_rule": "rev_20_2",
+   "dates": [
+    "2016-04-01",
+    "2024-10-31"
+   ]
+  },
+  "exp01_B_daily_20261103T220428Z": {
+   "T": 2162,
+   "N": 29,
+   "B": 2000,
+   "seed": 0,
+   "best_col": 16,
+   "best_mean_daily": 0.00044647318699489073,
+   "reality_check_p": 0.011,
+   "naive_p_best": 0.01,
+   "other_blocks": [
+    {
+     "mean_block": 5,
+     "reality_check_p": 0.0095,
+     "naive_p_best": 0.009
+    },
+    {
+     "mean_block": 20,
+     "reality_check_p": 0.0035,
+     "naive_p_best": 0.0035
+    }
+   ],
+   "note": "B=2000, mean block 10 trading days; Sullivan used B=500, the block length is this project's inference",
+   "best_rule": "mom_5_20",
+   "dates": [
+    "2016-04-01",
+    "2024-10-31"
+   ]
+  },
+  "exp01_P_5min_20261105T150844Z": {
+   "T": 2162,
+   "N": 29,
+   "B": 2000,
+   "seed": 0,
+   "best_col": 14,
+   "best_mean_daily": -0.00016983076809270526,
+   "reality_check_p": 1.0,
+   "naive_p_best": 0.9835,
+   "other_blocks": [
+    {
+     "mean_block": 5,
+     "reality_check_p": 1.0,
+     "naive_p_best": 0.9835
+    },
+    {
+     "mean_block": 20,
+     "reality_check_p": 1.0,
+     "naive_p_best": 0.986
+    }
+   ],
+   "note": "B=2000, mean block 10 trading days; Sullivan used B=500, the block length is this project's inference",
+   "best_rule": "chan_100",
+   "dates": [
+    "2016-04-01",
+    "2024-10-31"
+   ]
+  },
+  "exp01_P_daily_20261103T220814Z": {
+   "T": 2162,
+   "N": 29,
+   "B": 2000,
+   "seed": 0,
+   "best_col": 16,
+   "best_mean_daily": 0.0009489948086460299,
+   "reality_check_p": 0.0,
+   "naive_p_best": 0.0,
+   "other_blocks": [
+    {
+     "mean_block": 5,
+     "reality_check_p": 0.0,
+     "naive_p_best": 0.0
+    },
+    {
+     "mean_block": 20,
+     "reality_check_p": 0.0,
+     "naive_p_best": 0.0
+    }
+   ],
+   "note": "B=2000, mean block 10 trading days; Sullivan used B=500, the block length is this project's inference",
+   "best_rule": "mom_5_20",
+   "dates": [
+    "2016-04-01",
+    "2024-10-31"
+   ]
+  }
+ }
+}

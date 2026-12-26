@@ -1,0 +1,10 @@
+{
+ "at": "2026-11-05T17:34:42Z",
+ "passed": 192,
+ "failed": 1,
+ "summary": "1 failed, 192 passed in 384.98s (0:06:24)",
+ "seeded_caught": 10,
+ "seeded_total": 10,
+ "auditor_caught": 32,
+ "auditor_total": 32
+}

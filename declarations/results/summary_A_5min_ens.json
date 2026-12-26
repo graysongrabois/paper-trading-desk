@@ -1,0 +1,514 @@
+{
+ "run_id": "exp03_A_5min_ens_20261105T232237Z",
+ "track": "5min",
+ "family": "ens (EXPERIMENT_03)",
+ "K_used": 97,
+ "K_max": 300,
+ "effective_k": {
+  "N": 39,
+  "clusters": 3,
+  "silhouette": 0.48093561323972167,
+  "marchenko_pastur": 3,
+  "effective_rank": 3.8564380539441037,
+  "k_lower": 3,
+  "k_upper": 4,
+  "note": "estimators validated only on simulated clusters (LdP26 A.3); report DSR at both bounds"
+ },
+ "pbo_cumulative_39_columns": {
+  "pbo": 0.0,
+  "n_combos": 2000,
+  "S": 16,
+  "N": 39,
+  "T": 1659,
+  "degradation_slope": -0.9135286933227467,
+  "prob_oos_loss": 0.473,
+  "mean_is_sr_best": 0.022942383804461685,
+  "mean_oos_sr_best": 0.0016881493239119443,
+  "note": "CSCV is not chronological; diagnostic of the selection procedure, coarse for small N (R4.4)"
+ },
+ "var_sr": {
+  "var_sr": 0.011961579857900542,
+  "var_cross_trial": 0.011961579857900542,
+  "var_floor_single_trial": 0.0005328361056759919,
+  "floored": false
+ },
+ "reality_check": {
+  "T": 1659,
+  "N": 39,
+  "B": 2000,
+  "seed": 0,
+  "best_col": 31,
+  "best_mean_daily": 6.16088895249474e-05,
+  "reality_check_p": 0.665,
+  "naive_p_best": 0.2015,
+  "per_column_adjusted_p": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.948,
+   0.665,
+   1.0,
+   0.9805,
+   0.845,
+   0.8325,
+   0.769,
+   0.8615,
+   0.8
+  ],
+  "other_blocks": [
+   {
+    "mean_block": 5,
+    "reality_check_p": 0.6705,
+    "naive_p_best": 0.161,
+    "per_column_adjusted_p": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.952,
+     0.6705,
+     1.0,
+     0.985,
+     0.8665,
+     0.852,
+     0.775,
+     0.88,
+     0.8095
+    ]
+   },
+   {
+    "mean_block": 20,
+    "reality_check_p": 0.6565,
+    "naive_p_best": 0.22,
+    "per_column_adjusted_p": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.9445,
+     0.6565,
+     1.0,
+     0.976,
+     0.847,
+     0.837,
+     0.7665,
+     0.8635,
+     0.7995
+    ]
+   }
+  ],
+  "note": "B=2000, mean block 10 trading days; Sullivan used B=500, the block length is this project's inference"
+ },
+ "reality_check_columns": [
+  "exp01_A_5min_20261105T143205Z_5min_ma_5_20",
+  "exp01_A_5min_20261105T143205Z_5min_ma_5_50",
+  "exp01_A_5min_20261105T143205Z_5min_ma_5_100",
+  "exp01_A_5min_20261105T143205Z_5min_ma_5_200",
+  "exp01_A_5min_20261105T143205Z_5min_ma_10_20",
+  "exp01_A_5min_20261105T143205Z_5min_ma_10_50",
+  "exp01_A_5min_20261105T143205Z_5min_ma_10_100",
+  "exp01_A_5min_20261105T143205Z_5min_ma_10_200",
+  "exp01_A_5min_20261105T143205Z_5min_ma_20_50",
+  "exp01_A_5min_20261105T143205Z_5min_ma_20_100",
+  "exp01_A_5min_20261105T143205Z_5min_ma_20_200",
+  "exp01_A_5min_20261105T143205Z_5min_chan_10",
+  "exp01_A_5min_20261105T143205Z_5min_chan_20",
+  "exp01_A_5min_20261105T143205Z_5min_chan_50",
+  "exp01_A_5min_20261105T143205Z_5min_chan_100",
+  "exp01_A_5min_20261105T143205Z_5min_mom_5_5",
+  "exp01_A_5min_20261105T143205Z_5min_mom_5_20",
+  "exp01_A_5min_20261105T143205Z_5min_mom_20_5",
+  "exp01_A_5min_20261105T143205Z_5min_mom_20_20",
+  "exp01_A_5min_20261105T143205Z_5min_mom_60_5",
+  "exp01_A_5min_20261105T143205Z_5min_mom_60_20",
+  "exp01_A_5min_20261105T143205Z_5min_mom_120_5",
+  "exp01_A_5min_20261105T143205Z_5min_mom_120_20",
+  "exp01_A_5min_20261105T143205Z_5min_rev_1_1",
+  "exp01_A_5min_20261105T143205Z_5min_rev_1_2",
+  "exp01_A_5min_20261105T143205Z_5min_rev_5_1",
+  "exp01_A_5min_20261105T143205Z_5min_rev_5_2",
+  "exp01_A_5min_20261105T143205Z_5min_rev_20_1",
+  "exp01_A_5min_20261105T143205Z_5min_rev_20_2",
+  "exp02_A_5min_ml_20261105T172217Z_5min_ml_gbt_q10",
+  "exp02_A_5min_ml_20261105T172217Z_5min_ml_gbt_q05",
+  "exp02_A_5min_ml_20261105T172217Z_5min_ml_gbt_q02",
+  "exp02_A_5min_ml_20261105T172217Z_5min_ml_rf_q10",
+  "exp02_A_5min_ml_20261105T172217Z_5min_ml_rf_q05",
+  "exp02_A_5min_ml_20261105T172217Z_5min_ml_rf_q02",
+  "ens_h12_q05",
+  "ens_h12_q02",
+  "ens_h24_q05",
+  "ens_h24_q02"
+ ],
+ "baselines_sharpe_daily": {
+  "always_long": -0.05138346254579465,
+  "last_sign": -1.5308515067482982
+ },
+ "random_same_trade_count_baseline": "not run for the ML families (report-only item, not part of the gate)",
+ "n_rules_net_positive_1x": 4,
+ "n_rules_pass_gate_a": 2,
+ "n_rules_pass_pre_sealed": 0,
+ "candidates": [],
+ "best_by_primary_criterion": {
+  "rule_id": "ens_h12_q02",
+  "sharpe_daily": 0.028940740101309932,
+  "psr_nominal": 0.8950345344268373,
+  "dsr_2026_K": 8.25405266553422e-08,
+  "dsr_2026_kUpper": 0.13070887166349254,
+  "reality_check_adjusted_p": 0.769
+ },
+ "per_rule": {
+  "ens_h12_q05": {
+   "trade_share": 0.04814446646355533,
+   "n_trades": 64827,
+   "mean_net_daily_bp": 0.2512827376355538,
+   "mean_gross_bp_per_trade": 3.205383991275047,
+   "round_trip_cost_bp": 2.2054756808870972,
+   "lift_vs_always_long": 16.403021219526735,
+   "per_fold": [
+    {
+     "test_start": "2018-04-01",
+     "test_end": "2019-03-31",
+     "n_days": 251,
+     "mean_net_bp_per_day": -0.98924933934241,
+     "sharpe_daily": -0.05694451661662835,
+     "always_long_mean_bp_per_day": -8.186049291394466
+    },
+    {
+     "test_start": "2019-04-01",
+     "test_end": "2020-03-31",
+     "n_days": 253,
+     "mean_net_bp_per_day": 3.4456410811571803,
+     "sharpe_daily": 0.08063771424930359,
+     "always_long_mean_bp_per_day": -0.40639132324361316
+    },
+    {
+     "test_start": "2020-04-01",
+     "test_end": "2021-03-31",
+     "n_days": 252,
+     "mean_net_bp_per_day": 0.7413917853604955,
+     "sharpe_daily": 0.09289568293165226,
+     "always_long_mean_bp_per_day": -1.0608265794408593
+    },
+    {
+     "test_start": "2021-04-01",
+     "test_end": "2022-03-31",
+     "n_days": 253,
+     "mean_net_bp_per_day": 0.1278363938177246,
+     "sharpe_daily": 0.012100072171637008,
+     "always_long_mean_bp_per_day": -6.3386139454833845
+    },
+    {
+     "test_start": "2022-04-01",
+     "test_end": "2023-03-31",
+     "n_days": 251,
+     "mean_net_bp_per_day": -0.47735638283861315,
+     "sharpe_daily": -0.031440074888329436,
+     "always_long_mean_bp_per_day": -3.411111493201553
+    },
+    {
+     "test_start": "2023-04-01",
+     "test_end": "2024-03-31",
+     "n_days": 249,
+     "mean_net_bp_per_day": -0.02796131150113871,
+     "sharpe_daily": -0.005126783607993405,
+     "always_long_mean_bp_per_day": -4.567783259314477
+    },
+    {
+     "test_start": "2024-04-01",
+     "test_end": "2024-10-31",
+     "n_days": 150,
+     "mean_net_bp_per_day": -1.993080443405945,
+     "sharpe_daily": -0.21081850525363943,
+     "always_long_mean_bp_per_day": -8.006599481366568
+    }
+   ]
+  },
+  "ens_h12_q02": {
+   "trade_share": 0.020008637252339517,
+   "n_trades": 28099,
+   "mean_net_daily_bp": 0.4032134133845126,
+   "mean_gross_bp_per_trade": 5.834653046029789,
+   "round_trip_cost_bp": 2.209960717973122,
+   "lift_vs_always_long": 31.88013053180037,
+   "per_fold": [
+    {
+     "test_start": "2018-04-01",
+     "test_end": "2019-03-31",
+     "n_days": 251,
+     "mean_net_bp_per_day": -0.37934105986353606,
+     "sharpe_daily": -0.032903460576071915,
+     "always_long_mean_bp_per_day": -8.186049291394466
+    },
+    {
+     "test_start": "2019-04-01",
+     "test_end": "2020-03-31",
+     "n_days": 253,
+     "mean_net_bp_per_day": 3.3194839809573677,
+     "sharpe_daily": 0.10717961043441905,
+     "always_long_mean_bp_per_day": -0.40639132324361316
+    },
+    {
+     "test_start": "2020-04-01",
+     "test_end": "2021-03-31",
+     "n_days": 252,
+     "mean_net_bp_per_day": 0.7186208814981981,
+     "sharpe_daily": 0.1490014567891728,
+     "always_long_mean_bp_per_day": -1.0608265794408593
+    },
+    {
+     "test_start": "2021-04-01",
+     "test_end": "2022-03-31",
+     "n_days": 253,
+     "mean_net_bp_per_day": 0.23603538212909012,
+     "sharpe_daily": 0.03642351537407504,
+     "always_long_mean_bp_per_day": -6.3386139454833845
+    },
+    {
+     "test_start": "2022-04-01",
+     "test_end": "2023-03-31",
+     "n_days": 251,
+     "mean_net_bp_per_day": -0.3688358266463003,
+     "sharpe_daily": -0.0426087015073033,
+     "always_long_mean_bp_per_day": -3.411111493201553
+    },
+    {
+     "test_start": "2023-04-01",
+     "test_end": "2024-03-31",
+     "n_days": 249,
+     "mean_net_bp_per_day": -0.07240818211311321,
+     "sharpe_daily": -0.02316145633383567,
+     "always_long_mean_bp_per_day": -4.567783259314477
+    },
+    {
+     "test_start": "2024-04-01",
+     "test_end": "2024-10-31",
+     "n_days": 150,
+     "mean_net_bp_per_day": -1.3725718155558635,
+     "sharpe_daily": -0.21124421333279286,
+     "always_long_mean_bp_per_day": -8.006599481366568
+    }
+   ]
+  },
+  "ens_h24_q05": {
+   "trade_share": 0.061216170972969844,
+   "n_trades": 46690,
+   "mean_net_daily_bp": 0.1875705688050535,
+   "mean_gross_bp_per_trade": 3.203180906472382,
+   "round_trip_cost_bp": 2.1658497970514805,
+   "lift_vs_always_long": 8.945669803125371,
+   "per_fold": [
+    {
+     "test_start": "2018-04-01",
+     "test_end": "2019-03-31",
+     "n_days": 251,
+     "mean_net_bp_per_day": -0.24659031011072696,
+     "sharpe_daily": -0.011449091743142126,
+     "always_long_mean_bp_per_day": -8.186049291394466
+    },
+    {
+     "test_start": "2019-04-01",
+     "test_end": "2020-03-31",
+     "n_days": 253,
+     "mean_net_bp_per_day": 2.9625618187166203,
+     "sharpe_daily": 0.06197339954712657,
+     "always_long_mean_bp_per_day": -0.40639132324361316
+    },
+    {
+     "test_start": "2020-04-01",
+     "test_end": "2021-03-31",
+     "n_days": 252,
+     "mean_net_bp_per_day": 0.00939815991306764,
+     "sharpe_daily": 0.000928546632209775,
+     "always_long_mean_bp_per_day": -1.0608265794408593
+    },
+    {
+     "test_start": "2021-04-01",
+     "test_end": "2022-03-31",
+     "n_days": 253,
+     "mean_net_bp_per_day": 0.3499169205983233,
+     "sharpe_daily": 0.03237577364960066,
+     "always_long_mean_bp_per_day": -6.3386139454833845
+    },
+    {
+     "test_start": "2022-04-01",
+     "test_end": "2023-03-31",
+     "n_days": 251,
+     "mean_net_bp_per_day": -1.007666372103825,
+     "sharpe_daily": -0.0697970922648171,
+     "always_long_mean_bp_per_day": -3.411111493201553
+    },
+    {
+     "test_start": "2023-04-01",
+     "test_end": "2024-03-31",
+     "n_days": 249,
+     "mean_net_bp_per_day": 0.10770430764904945,
+     "sharpe_daily": 0.021657325267139392,
+     "always_long_mean_bp_per_day": -4.567783259314477
+    },
+    {
+     "test_start": "2024-04-01",
+     "test_end": "2024-10-31",
+     "n_days": 150,
+     "mean_net_bp_per_day": -1.6083055271063393,
+     "sharpe_daily": -0.14246407452451468,
+     "always_long_mean_bp_per_day": -8.006599481366568
+    }
+   ]
+  },
+  "ens_h24_q02": {
+   "trade_share": 0.025794409661146066,
+   "n_trades": 20830,
+   "mean_net_daily_bp": 0.3392460969373944,
+   "mean_gross_bp_per_trade": 6.27630497552423,
+   "round_trip_cost_bp": 2.148290807984119,
+   "lift_vs_always_long": 19.37099046459403,
+   "per_fold": [
+    {
+     "test_start": "2018-04-01",
+     "test_end": "2019-03-31",
+     "n_days": 251,
+     "mean_net_bp_per_day": -0.32385275549966275,
+     "sharpe_daily": -0.02845543337168742,
+     "always_long_mean_bp_per_day": -8.186049291394466
+    },
+    {
+     "test_start": "2019-04-01",
+     "test_end": "2020-03-31",
+     "n_days": 253,
+     "mean_net_bp_per_day": 3.0919883902320238,
+     "sharpe_daily": 0.07844764304037266,
+     "always_long_mean_bp_per_day": -0.40639132324361316
+    },
+    {
+     "test_start": "2020-04-01",
+     "test_end": "2021-03-31",
+     "n_days": 252,
+     "mean_net_bp_per_day": 0.19653772101055142,
+     "sharpe_daily": 0.05137228846618982,
+     "always_long_mean_bp_per_day": -1.0608265794408593
+    },
+    {
+     "test_start": "2021-04-01",
+     "test_end": "2022-03-31",
+     "n_days": 253,
+     "mean_net_bp_per_day": 0.14470599348234894,
+     "sharpe_daily": 0.022684936445068804,
+     "always_long_mean_bp_per_day": -6.3386139454833845
+    },
+    {
+     "test_start": "2022-04-01",
+     "test_end": "2023-03-31",
+     "n_days": 251,
+     "mean_net_bp_per_day": -0.30792507132141766,
+     "sharpe_daily": -0.03997415523890236,
+     "always_long_mean_bp_per_day": -3.411111493201553
+    },
+    {
+     "test_start": "2023-04-01",
+     "test_end": "2024-03-31",
+     "n_days": 249,
+     "mean_net_bp_per_day": -0.04278033584268986,
+     "sharpe_daily": -0.017915544508338002,
+     "always_long_mean_bp_per_day": -4.567783259314477
+    },
+    {
+     "test_start": "2024-04-01",
+     "test_end": "2024-10-31",
+     "n_days": 150,
+     "mean_net_bp_per_day": -0.9091558119889123,
+     "sharpe_daily": -0.12667465500719735,
+     "always_long_mean_bp_per_day": -8.006599481366568
+    }
+   ]
+  }
+ },
+ "evaluation_window": [
+  "2018-04-01",
+  "2024-10-31"
+ ],
+ "universe": "A",
+ "n_slots": 150,
+ "market_for_alpha": "Ken French daily Mkt-RF + RF",
+ "note": "trade_share counts bars loaded from 2018-03-01 (feature warm-up), about 1% more bars than the evaluation window",
+ "verdict": "NULL: no ens trial passes the pre-sealed gate items on the discovery sample (write up the null; no second ML round without a new declared idea)"
+}

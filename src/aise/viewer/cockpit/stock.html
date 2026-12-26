@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stock · Cockpit</title>
+<link rel="stylesheet" href="/ds.css">
+</head>
+<body>
+<div class="paperstrip" role="status">PAPER, nothing trades until Start</div>
+<div id="chrome"></div>
+<main class="page">
+  <div class="row">
+    <label class="lab" for="runsel">Run</label><select id="runsel"></select>
+    <label class="lab" for="symsel">Stock</label><select id="symsel"></select>
+    <span id="stockhead" class="mute"></span>
+  </div>
+  <div class="stockgrid">
+    <div style="display:grid;gap:var(--gap);min-width:0">
+      <section class="panel" data-panel="candles">
+        <h2>Candles and the analyst's levels <span class="spacer"></span><label class="row mute" style="gap:4px"><input id="after" type="checkbox"> show what happened next</label></h2>
+        <div class="body flush"><div id="chart" class="chart tall"></div></div>
+        <div id="chartnote" class="legend mute"></div>
+      </section>
+      <section class="panel" data-panel="ribbon">
+        <h2>ML probability ribbon <span class="spacer"></span><span id="ribnote" class="mute"></span></h2>
+        <div class="body"><div id="ribbon" class="chart" style="height:150px"></div></div>
+      </section>
+    </div>
+    <div style="display:grid;gap:var(--gap);min-width:0">
+      <section class="panel" data-panel="replay">
+        <h2>Analyst zoom replay</h2>
+        <div id="replay" class="body"><div class="empty">Loading…</div></div>
+      </section>
+      <section class="panel" data-panel="notes">
+        <h2>Buy and sell notes</h2>
+        <div id="notes" class="body"></div>
+      </section>
+      <section class="panel" data-panel="fan">
+        <h2>Forecast fan <span class="spacer"></span><span class="tag">NO MODEL YET</span></h2>
+        <div id="fan" class="body"></div>
+      </section>
+    </div>
+  </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/lightweight-charts@5.2.1/dist/lightweight-charts.standalone.production.js" onerror="window.__lwFailed=true"></script>
+<script type="module" src="/js/stock.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+ "track": "daily",
+ "n_worlds": 100,
+ "n_symbols": 50,
+ "window": [
+  "2016-04-01",
+  "2024-10-31"
+ ],
+ "rate_psr_unadjusted_ge_0.95": 0.66,
+ "rate_dsr_declaredK_ge_0.95": 0.51,
+ "rate_dsr_kLower_ge_0.95": 0.58,
+ "rate_pbo_le_0.10": 0.17,
+ "rate_dsr_and_pbo_only": 0.16,
+ "rate_beats_buy_and_hold": 0.54,
+ "rate_alpha_ci_above_zero": 0.14,
+ "rate_full_statistical_gate (dsr_K & pbo & beats_bh & alpha>0)": 0.0,
+ "by_kind": {
+  "random_walk": 0.0,
+  "block_permuted": 0.0
+ },
+ "mean_best_sr_daily": 0.0717028104442709,
+ "mean_frac_rules_net_positive": 0.7079310344827586,
+ "k_lower_median": 2.0,
+ "k_upper_median": 6.5,
+ "nominal_level": 0.05,
+ "verdict": "PASS",
+ "note": "DSR and PBO alone do not reject long-only rules in worlds with drift (block-permuted worlds keep the real 2016-2024 drift; a long-only rule inherits it as beta). The gate's baseline and alpha items (R12.3e, R6.12) are what reject it; the verdict uses the full statistical gate, and the DSR/PBO-only rate is reported as a diagnostic."
+}

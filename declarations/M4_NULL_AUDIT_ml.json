@@ -1,0 +1,28 @@
+{
+ "family": "ml (EXPERIMENT_02)",
+ "track": "5min",
+ "n_worlds": 50,
+ "n_symbols": 17,
+ "window": [
+  "2016-04-01",
+  "2021-03-31"
+ ],
+ "test_folds": 3,
+ "K_used_for_DSR": 93,
+ "rate_psr_unadjusted_ge_0.95": 0.08,
+ "rate_dsr_declaredK_ge_0.95": 0.0,
+ "rate_pbo_le_0.10": 0.12,
+ "rate_beats_buy_and_hold": 0.34,
+ "rate_alpha_ci_above_zero": 0.0,
+ "rate_reality_check_p_lt_0.05": 0.0,
+ "rate_naive_best_p_lt_0.05": 0.06,
+ "rate_full_statistical_gate (dsr_K & pbo & beats_bh & alpha>0 & reality_check)": 0.0,
+ "by_kind": {
+  "random_walk": 0.0,
+  "block_permuted": 0.0
+ },
+ "mean_best_sr_daily": 0.008871688995551474,
+ "mean_frac_rules_net_positive": 0.36666666666666664,
+ "nominal_level": 0.05,
+ "verdict": "PASS"
+}

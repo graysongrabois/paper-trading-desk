@@ -1,0 +1,62 @@
+{
+ "run_id": "exp01_B_daily_20261103T220428Z",
+ "track": "daily",
+ "K_used": 29,
+ "K_max": 300,
+ "effective_k": {
+  "N": 29,
+  "clusters": 2,
+  "silhouette": 0.5156865073866231,
+  "marchenko_pastur": 3,
+  "effective_rank": 2.7259155681524274,
+  "k_lower": 2,
+  "k_upper": 3,
+  "note": "estimators validated only on simulated clusters (LdP26 A.3); report DSR at both bounds"
+ },
+ "pbo": {
+  "pbo": 0.448,
+  "n_combos": 2000,
+  "S": 16,
+  "N": 29,
+  "T": 2162,
+  "degradation_slope": -0.9293837275902114,
+  "prob_oos_loss": 0.1115,
+  "mean_is_sr_best": 0.05397055456379698,
+  "mean_oos_sr_best": 0.03355199498969309,
+  "note": "CSCV is not chronological; diagnostic of the selection procedure, coarse for small N (R4.4)"
+ },
+ "var_sr": {
+  "var_sr": 0.00041984229592735643,
+  "var_cross_trial": 0.00014963534084912273,
+  "var_floor_single_trial": 0.00041984229592735643,
+  "floored": true
+ },
+ "baselines_sharpe_daily": {
+  "buy_and_hold": 0.044712647382601334,
+  "always_long": 0.044712647382601334,
+  "last_sign": 0.010375871328068621,
+  "follow_the_best_so_far": 0.03344233872230922,
+  "random_same_trade_count_best_rule": {
+   "n_draws": 200,
+   "n_symbols": 60,
+   "sharpe_daily_p95": 0.0488308744391863,
+   "sharpe_daily_mean": 0.046348659590605454
+  }
+ },
+ "n_rules_net_positive_1x": 27,
+ "n_rules_pass_gate_a": 27,
+ "n_rules_pass_pre_sealed": 0,
+ "candidates": [],
+ "best_by_primary_criterion": {
+  "rule_id": "mom_5_20",
+  "sharpe_daily": 0.04756484512517785,
+  "psr_nominal": 0.9898663602621883,
+  "dsr_2026_K29": 0.7005416975981635,
+  "dsr_2026_kUpper": 0.9751988429597002
+ },
+ "label": "frozen blue-chip list; survivorship-biased by construction; results apply to long-lived mega-caps only",
+ "universe": "B",
+ "n_slots": 274,
+ "market_for_alpha": "Ken French daily Mkt-RF + RF",
+ "verdict": "NULL: no rule passes the pre-sealed gate items on the discovery sample (R12.2 path: write up the null)"
+}

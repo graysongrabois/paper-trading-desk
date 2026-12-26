@@ -1,0 +1,346 @@
+[
+ {
+  "rule_id": "sw_label_t2",
+  "T_days": 2162,
+  "n_trades": 51332,
+  "exposure": 0.2527104532839963,
+  "mean_sessions_held": 1.884711291202369,
+  "exits": {
+   "time": 36500,
+   "stop": 11537,
+   "target": 1859,
+   "stop_gap": 1168,
+   "target_gap": 268
+  },
+  "gap_through_stop_trades": 1168,
+  "worst_gap_loss_bp": -2994.25727600212,
+  "skipped_gap_down_entries": 5057,
+  "mean_net_bp_per_trade": -1.5490654023039854,
+  "mean_gross_bp_per_trade": 5.192474084996694,
+  "mean_cost_bp_per_trade": 6.741539487300679,
+  "mean_net_daily_bp": -0.2567312389464362,
+  "sharpe_daily": -0.010403894742334571,
+  "sharpe_annual": -0.16515670892825815,
+  "skew": -0.05897054609235213,
+  "kurt": 6.714310647579918,
+  "rho": 0.012296884105375066,
+  "psr_nominal": 0.3163818272191563,
+  "dsr_K": 0.006169853573053155,
+  "dsr_k_upper": 0.006169853573053155,
+  "K": 5,
+  "min_trl_days": Infinity,
+  "power_at_sr1": 0.4215587166804513,
+  "sharpe_buy_and_hold": 0.044300691965087055,
+  "alpha_daily_bp": -1.0505213268771665,
+  "alpha_ci95_bp": [
+   -1.8727706053319946,
+   -0.22827204842233823
+  ],
+  "beta": 0.130428193502526,
+  "variants": {
+   "cost0.5_delay0": {
+    "mean_net_daily_bp": 0.27701679788471234,
+    "sharpe_daily": 0.011237264193043191,
+    "mean_net_bp_per_trade": 1.8217043413463532
+   },
+   "cost2_delay0": {
+    "mean_net_daily_bp": -1.3242273126087283,
+    "sharpe_daily": -0.053533660083692966,
+    "mean_net_bp_per_trade": -8.290604889604662
+   },
+   "cost3_delay0": {
+    "mean_net_daily_bp": -2.3917233862710185,
+    "sharpe_daily": -0.0964023674234202,
+    "mean_net_bp_per_trade": -15.032144376905345
+   },
+   "cost1_delay1": {
+    "mean_net_daily_bp": -0.370532138252196,
+    "sharpe_daily": -0.01469498356091003,
+    "mean_net_bp_per_trade": -2.1883719380017914
+   }
+  },
+  "net_pos_1x": false,
+  "net_pos_2x": false,
+  "net_pos_delay1": false,
+  "rc_adjusted_p": 0.9445,
+  "per_year_net_daily_bp": {
+   "2016": 0.05043836301723913,
+   "2017": 1.2010750867286155,
+   "2018": -1.6897204665188412,
+   "2019": 0.7196366518747435,
+   "2020": -0.43936841500784535,
+   "2021": 0.0674442270657826,
+   "2022": -2.315840296154552,
+   "2023": 0.7105482968040849,
+   "2024": -0.5951753932388496
+  },
+  "beats_buy_and_hold": false,
+  "alpha_ci_above_zero": false,
+  "gate_a_costs": false,
+  "headroom_x": 0.770220821932138,
+  "gate_b_headroom": false,
+  "gate_d_stats": false,
+  "beats_random_entries_p95": null,
+  "gate_e_baselines": false,
+  "gate_f_reality_check": false,
+  "passes": false
+ },
+ {
+  "rule_id": "sw_label_t5",
+  "T_days": 2162,
+  "n_trades": 35076,
+  "exposure": 0.3236416897934012,
+  "mean_sessions_held": 3.614237655376896,
+  "exits": {
+   "stop": 13976,
+   "time": 13182,
+   "target": 5027,
+   "stop_gap": 1983,
+   "target_gap": 908
+  },
+  "gap_through_stop_trades": 1983,
+  "worst_gap_loss_bp": -2994.25727600212,
+  "skipped_gap_down_entries": 3686,
+  "mean_net_bp_per_trade": 3.323215910151246,
+  "mean_gross_bp_per_trade": 10.047504862652227,
+  "mean_cost_bp_per_trade": 6.724288952500978,
+  "mean_net_daily_bp": 0.3522649263216518,
+  "sharpe_daily": 0.01140922866291157,
+  "sharpe_annual": 0.18111589015880397,
+  "skew": -0.08222344079227233,
+  "kurt": 8.754290996451934,
+  "rho": -0.0006912897327111466,
+  "psr_nominal": 0.7022439432475862,
+  "dsr_K": 0.16020875217106817,
+  "dsr_k_upper": 0.16020875217106817,
+  "K": 5,
+  "min_trl_days": 20755.896587081454,
+  "power_at_sr1": 0.42900436126607366,
+  "sharpe_buy_and_hold": 0.044300691965087055,
+  "alpha_daily_bp": -0.6760477719388569,
+  "alpha_ci95_bp": [
+   -1.6734729985902623,
+   0.3213774547125486
+  ],
+  "beta": 0.16896276437446556,
+  "variants": {
+   "cost0.5_delay0": {
+    "mean_net_daily_bp": 0.7161396968736882,
+    "sharpe_daily": 0.023213881478510383,
+    "mean_net_bp_per_trade": 6.685360386401734
+   },
+   "cost2_delay0": {
+    "mean_net_daily_bp": -0.37548461478241607,
+    "sharpe_daily": -0.01213924511162168,
+    "mean_net_bp_per_trade": -3.401073042349731
+   },
+   "cost3_delay0": {
+    "mean_net_daily_bp": -1.1032341558864824,
+    "sharpe_daily": -0.03559583652286994,
+    "mean_net_bp_per_trade": -10.12536199485071
+   },
+   "cost1_delay1": {
+    "mean_net_daily_bp": 0.17251969962659164,
+    "sharpe_daily": 0.005481876826371583,
+    "mean_net_bp_per_trade": 1.5496064890344432
+   }
+  },
+  "net_pos_1x": true,
+  "net_pos_2x": false,
+  "net_pos_delay1": true,
+  "rc_adjusted_p": 0.316,
+  "per_year_net_daily_bp": {
+   "2016": 0.1062227502420626,
+   "2017": 1.910132618216472,
+   "2018": -1.1646050577730864,
+   "2019": 1.5715372404088153,
+   "2020": 0.7365555305288557,
+   "2021": 0.35117506388065917,
+   "2022": -1.417023438572999,
+   "2023": 0.7395162735295141,
+   "2024": 0.25641029637243196
+  },
+  "beats_buy_and_hold": false,
+  "alpha_ci_above_zero": false,
+  "gate_a_costs": false,
+  "headroom_x": 1.4942107535273657,
+  "gate_b_headroom": false,
+  "gate_d_stats": false,
+  "beats_random_entries_p95": null,
+  "gate_e_baselines": false,
+  "gate_f_reality_check": false,
+  "passes": false
+ },
+ {
+  "rule_id": "sw_label_t10",
+  "T_days": 2162,
+  "n_trades": 28776,
+  "exposure": 0.35688559975331485,
+  "mean_sessions_held": 4.875347511815402,
+  "exits": {
+   "stop": 14266,
+   "target": 7056,
+   "time": 4079,
+   "stop_gap": 2147,
+   "target_gap": 1228
+  },
+  "gap_through_stop_trades": 2147,
+  "worst_gap_loss_bp": -2994.25727600212,
+  "skipped_gap_down_entries": 3153,
+  "mean_net_bp_per_trade": 6.0001881144732385,
+  "mean_gross_bp_per_trade": 12.710802792410842,
+  "mean_cost_bp_per_trade": 6.710614677937601,
+  "mean_net_daily_bp": 0.5242549249990821,
+  "sharpe_daily": 0.01580543562757643,
+  "sharpe_annual": 0.25090351220164403,
+  "skew": -0.2119632241888702,
+  "kurt": 7.573739898432506,
+  "rho": 0.0049188456253705885,
+  "psr_nominal": 0.7677033185696667,
+  "dsr_K": 0.24524108964631797,
+  "dsr_k_upper": 0.24524108964631797,
+  "K": 5,
+  "min_trl_days": 10937.399171949462,
+  "power_at_sr1": 0.4259312161876704,
+  "sharpe_buy_and_hold": 0.044300691965087055,
+  "alpha_daily_bp": -0.5960218407799539,
+  "alpha_ci95_bp": [
+   -1.675737174413147,
+   0.48369349285323915
+  ],
+  "beta": 0.18407344335113812,
+  "variants": {
+   "cost0.5_delay0": {
+    "mean_net_daily_bp": 0.8222235115323503,
+    "sharpe_daily": 0.024809008433651747,
+    "mean_net_bp_per_trade": 9.355495453442039
+   },
+   "cost2_delay0": {
+    "mean_net_daily_bp": -0.07168224806744988,
+    "sharpe_daily": -0.0021573695302994616,
+    "mean_net_bp_per_trade": -0.7104265634643597
+   },
+   "cost3_delay0": {
+    "mean_net_daily_bp": -0.6676194211339803,
+    "sharpe_daily": -0.020055714019301348,
+    "mean_net_bp_per_trade": -7.421041241401962
+   },
+   "cost1_delay1": {
+    "mean_net_daily_bp": 0.49825316466828484,
+    "sharpe_daily": 0.014602827773073946,
+    "mean_net_bp_per_trade": 5.269457564873796
+   }
+  },
+  "net_pos_1x": true,
+  "net_pos_2x": false,
+  "net_pos_delay1": true,
+  "rc_adjusted_p": 0.2175,
+  "per_year_net_daily_bp": {
+   "2016": 0.17747180497421705,
+   "2017": 2.1194959307423757,
+   "2018": -1.3080478002413274,
+   "2019": 1.9493181910502526,
+   "2020": 0.5867592025670538,
+   "2021": 0.8283468664468926,
+   "2022": -1.52947643014342,
+   "2023": 1.0728614920489408,
+   "2024": 0.7731283912663252
+  },
+  "beats_buy_and_hold": false,
+  "alpha_ci_above_zero": false,
+  "gate_a_costs": false,
+  "headroom_x": 1.894133906123381,
+  "gate_b_headroom": false,
+  "gate_d_stats": false,
+  "beats_random_entries_p95": false,
+  "gate_e_baselines": false,
+  "gate_f_reality_check": false,
+  "passes": false
+ },
+ {
+  "rule_id": "sw_label_t5_vol15",
+  "T_days": 2162,
+  "n_trades": 8160,
+  "exposure": 0.06795868023435091,
+  "mean_sessions_held": 3.367156862745098,
+  "exits": {
+   "stop": 3533,
+   "time": 2704,
+   "target": 1269,
+   "stop_gap": 453,
+   "target_gap": 201
+  },
+  "gap_through_stop_trades": 453,
+  "worst_gap_loss_bp": -2994.25727600212,
+  "skipped_gap_down_entries": 1164,
+  "mean_net_bp_per_trade": -6.961069661422122,
+  "mean_gross_bp_per_trade": -0.28604729108171106,
+  "mean_cost_bp_per_trade": 6.67502237034041,
+  "mean_net_daily_bp": -0.17374284142074528,
+  "sharpe_daily": -0.021166623965394125,
+  "sharpe_annual": -0.33600973864351613,
+  "skew": -1.315100564559845,
+  "kurt": 15.856638641070301,
+  "rho": -0.05349872134756855,
+  "psr_nominal": 0.14955797782718872,
+  "dsr_K": 0.0005838215288530504,
+  "dsr_k_upper": 0.0005838215288530504,
+  "K": 5,
+  "min_trl_days": Infinity,
+  "power_at_sr1": 0.46118430047791503,
+  "sharpe_buy_and_hold": 0.044300691965087055,
+  "alpha_daily_bp": -0.36604757434603336,
+  "alpha_ci95_bp": [
+   -0.6730183064593661,
+   -0.059076842232700724
+  ],
+  "beta": 0.03159772249463995,
+  "variants": {
+   "cost0.5_delay0": {
+    "mean_net_daily_bp": -0.08970119252225818,
+    "sharpe_daily": -0.010945215369017273,
+    "mean_net_bp_per_trade": -3.6235584762519193
+   },
+   "cost2_delay0": {
+    "mean_net_daily_bp": -0.3418261392177196,
+    "sharpe_daily": -0.04149437818379091,
+    "mean_net_bp_per_trade": -13.636092031762532
+   },
+   "cost3_delay0": {
+    "mean_net_daily_bp": -0.5099094370146939,
+    "sharpe_daily": -0.06163926126688673,
+    "mean_net_bp_per_trade": -20.311114402102948
+   },
+   "cost1_delay1": {
+    "mean_net_daily_bp": 0.047426494197004426,
+    "sharpe_daily": 0.005617054864637377,
+    "mean_net_bp_per_trade": 1.973972216542102
+   }
+  },
+  "net_pos_1x": false,
+  "net_pos_2x": false,
+  "net_pos_delay1": true,
+  "rc_adjusted_p": 0.89,
+  "per_year_net_daily_bp": {
+   "2016": 0.26200538597177997,
+   "2017": 0.14238035634109975,
+   "2018": -0.5144522643630672,
+   "2019": -0.19499119821071548,
+   "2020": -0.9862663167037163,
+   "2021": 0.20880257635047167,
+   "2022": -0.2409053014096894,
+   "2023": -0.06049673070241724,
+   "2024": -0.0504676720117983
+  },
+  "beats_buy_and_hold": false,
+  "alpha_ci_above_zero": false,
+  "gate_a_costs": false,
+  "headroom_x": -0.04285338313662061,
+  "gate_b_headroom": false,
+  "gate_d_stats": false,
+  "beats_random_entries_p95": null,
+  "gate_e_baselines": false,
+  "gate_f_reality_check": false,
+  "passes": false
+ }
+]

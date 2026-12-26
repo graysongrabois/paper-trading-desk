@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Command · Cockpit</title>
+<link rel="stylesheet" href="/ds.css">
+</head>
+<body>
+<div class="paperstrip" role="status">PAPER, nothing trades until Start</div>
+<div id="chrome"></div>
+<main class="page">
+  <div class="cols">
+    <div style="display:grid;gap:var(--gap);min-width:0">
+      <section class="panel" data-panel="equity">
+        <h2>Equity per book · all rehearsal days in order <span class="spacer"></span><span id="eqnote" class="mute"></span></h2>
+        <div class="body"><div id="equity" class="chart"></div></div>
+        <div id="eqlegend" class="legend"></div>
+      </section>
+      <section class="panel" data-panel="today">
+        <h2>Today's P&amp;L <span class="spacer"></span><span id="todaylab" class="mute"></span></h2>
+        <div id="today" class="body"></div>
+      </section>
+    </div>
+    <section class="panel" data-panel="feed">
+      <h2>Live desk feed <span class="spacer"></span><span id="deskstate" class="mute"></span></h2>
+      <div id="feed" class="feed"><div class="empty">Loading…</div></div>
+    </section>
+  </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/lightweight-charts@5.2.1/dist/lightweight-charts.standalone.production.js" onerror="window.__lwFailed=true"></script>
+<script type="module" src="/js/command.js"></script>
+</body>
+</html>
